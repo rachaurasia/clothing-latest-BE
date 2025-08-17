@@ -1,0 +1,19 @@
+
+package com.example.shop.model;
+
+import jakarta.persistence.*;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+@Entity
+@Table(name = "order_item")
+@Getter @Setter @NoArgsConstructor
+public class OrderItem {
+    @Id @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+    private Long productId;
+    private String productName;
+    private Double price;
+    private Integer quantity;
+}

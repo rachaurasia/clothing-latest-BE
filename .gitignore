@@ -1,0 +1,23 @@
+# Maven
+/target/
+.idea/
+.settings/
+.classpath
+.project
+
+# IDEs and other tools
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Ignore appdata folder
+AppData/
+/AppData/
